@@ -1,0 +1,15 @@
+# Runtime dependencies for Streamlit Community Cloud (Python 3.11).
+# Linux cloud installs the explicit CPU wheel; Windows/macOS use the standard CPU-capable wheel.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit==1.69.0
+torch==2.16.0+cpu; sys_platform == "linux"
+torch==2.16.0; sys_platform != "linux"
+sentence-transformers==6.3.0
+chromadb==1.5.9
+google-genai==3.12.0
+rank-bm25==0.2.2
+python-dotenv==1.2.5
+pydantic==2.14.4
+numpy==2.4.6
+psutil==7.2.2

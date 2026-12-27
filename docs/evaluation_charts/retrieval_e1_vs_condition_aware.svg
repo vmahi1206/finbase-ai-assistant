@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="26" y="34" font-family="Segoe UI,Arial" font-size="22" font-weight="700" fill="#16344a">Retrieval/context comparison on development set</text>
+<text x="26" y="58" font-family="Segoe UI,Arial" font-size="11" fill="#708292">Same 32-question corpus; K metric denominators n=30 answerable; context coverage is requirement-match proxy.</text>
+<text x="26" y="100" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Document Hit@5 E1</text>
+<rect x="260" y="82" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="82" width="530.00" height="23" rx="4" fill="#0b8b84"/>
+<text x="798.00" y="98" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">100.0% n=30</text>
+<text x="26" y="146" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Document Hit@5 + condition</text>
+<rect x="260" y="128" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="128" width="530.00" height="23" rx="4" fill="#0b8b84"/>
+<text x="798.00" y="144" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">100.0% n=30</text>
+<text x="26" y="192" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Evidence Hit@5 E1</text>
+<rect x="260" y="174" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="174" width="300.33" height="23" rx="4" fill="#0b8b84"/>
+<text x="568.33" y="190" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">56.7% n=30</text>
+<text x="26" y="238" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Evidence Hit@5 + condition</text>
+<rect x="260" y="220" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="220" width="300.33" height="23" rx="4" fill="#0b8b84"/>
+<text x="568.33" y="236" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">56.7% n=30</text>
+<text x="26" y="284" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Final context fact/condition coverage E1</text>
+<rect x="260" y="266" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="266" width="266.77" height="23" rx="4" fill="#0b8b84"/>
+<text x="534.77" y="282" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">50.3% n=30</text>
+<text x="26" y="330" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Final context fact/condition coverage + condition</text>
+<rect x="260" y="312" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="312" width="358.63" height="23" rx="4" fill="#0b8b84"/>
+<text x="626.63" y="328" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">67.7% n=30</text>
+</svg>

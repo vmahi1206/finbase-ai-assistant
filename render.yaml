@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: finbase-api
+    runtime: docker
+    plan: 2c-4g
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: CORS_ORIGINS
+        sync: false
+      - key: VECTOR_STORE_DIR
+        value: /var/data/vector_store
+      - key: EMBEDDINGS_DIR
+        value: /app/backend/data/embeddings
+      - key: HF_HOME
+        value: /var/data/huggingface
+    disk:
+      name: finbase-runtime-data
+      mountPath: /var/data
+      sizeGB: 5

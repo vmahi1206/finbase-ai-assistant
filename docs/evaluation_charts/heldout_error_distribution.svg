@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="26" y="34" font-family="Segoe UI,Arial" font-size="22" font-weight="700" fill="#16344a">Held-out answerable error causes</text>
+<text x="26" y="58" font-family="Segoe UI,Arial" font-size="11" fill="#708292">Manual source review; error causes are primary labels and n=10 incorrect/partial answerable responses.</text>
+<text x="26" y="100" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Retrieval / wrong section</text>
+<rect x="260" y="82" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="82" width="318.00" height="23" rx="4" fill="#d26a5f"/>
+<text x="586.00" y="98" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">6.00 6/18 answerable misses</text>
+<text x="26" y="146" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Product/limit or table interpretation</text>
+<rect x="260" y="128" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="128" width="106.00" height="23" rx="4" fill="#d39b48"/>
+<text x="374.00" y="144" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">2.00 2/18</text>
+<text x="26" y="192" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Condition/timing incompleteness</text>
+<rect x="260" y="174" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="174" width="53.00" height="23" rx="4" fill="#8872b4"/>
+<text x="321.00" y="190" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">1.00 1/18 partial</text>
+<text x="26" y="238" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Currency glyph rendering</text>
+<rect x="260" y="220" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="220" width="53.00" height="23" rx="4" fill="#607f9a"/>
+<text x="321.00" y="236" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">1.00 1/18 partial</text>
+</svg>

@@ -1,0 +1,104 @@
+# Virtual Environment
+.venv/
+
+# Environment variables
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+**/__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage*
+
+# Dependencies
+venv/
+ENV/
+
+# Node modules and build
+node_modules/
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE specific
+.vscode/
+.idea/
+
+# Local evaluation scratch outputs (keep curated evaluation evidence under backend/evaluation)
+/audit_output.txt
+/preprocess_output.txt
+/ref_text.txt
+/debug_chunk_check.py
+/test_gemini.py
+/extract_pdfs.py
+/extract_ref.py
+
+# Local data and indexes (deployment bundle must be separately authorized)
+backend/vector_store/
+backend/data/*.pdf
+backend/data/processed/
+backend/data/embeddings/
+docs/AIML_Engineering_Assignment.docx
+docs/ARTH - Python Full Stack Developer Assignment Ref Material.pdf
+
+# Local temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Streamlit credentials
+.streamlit/secrets.toml
+
+.env.*
+!.env.example
+
+# Supplied assignment documents
+docs/*.pdf
+docs/*.docx
+
+# Restricted evaluation artifacts
+backend/evaluation/
+frontend/evaluation/
+docs/document_audit.json
+
+# Local evaluation helpers with source-derived answers, policy evidence, or PDF hashes
+backend/scripts/analyze_phase7_failures.py
+backend/scripts/analyze_retrieval_failures.py
+backend/scripts/finalize_phase11.py
+backend/scripts/prepare_phase11_datasets.py
+backend/scripts/test_live_api.py
+backend/scripts/validate_rag_pipeline.py
+docs/project_plan.md
+
+frontend/backend/evaluation/
+
+# Private assignment data and runtime artifacts
+backend/data/
+backend/vector_store/
+backend/evaluation/
+frontend/backend/evaluation/
+
+# Supplied assignment documents
+*.pdf
+*.docx
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local backups
+*.bundle

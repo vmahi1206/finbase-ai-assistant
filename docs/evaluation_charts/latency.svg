@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="26" y="34" font-family="Segoe UI,Arial" font-size="22" font-weight="700" fill="#16344a">Observed end-to-end mean latency</text>
+<text x="26" y="58" font-family="Segoe UI,Arial" font-size="11" fill="#708292">Different datasets/run paths; actual response-level samples (no synthetic latency).</text>
+<text x="26" y="100" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Phase 7 baseline mean</text>
+<rect x="260" y="82" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="82" width="181.97" height="23" rx="4" fill="#7f9aa9"/>
+<text x="449.97" y="98" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">4.12 n=32</text>
+<text x="26" y="146" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Phase 7B E1 mean</text>
+<rect x="260" y="128" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="128" width="181.97" height="23" rx="4" fill="#078a84"/>
+<text x="449.97" y="144" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">4.12 n=32</text>
+<text x="26" y="192" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Phase 11 targeted dev mean</text>
+<rect x="260" y="174" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="174" width="214.14" height="23" rx="4" fill="#468cbb"/>
+<text x="482.14" y="190" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">4.85 n=12</text>
+<text x="26" y="238" font-family="Segoe UI,Arial" font-size="12" fill="#30495a">Phase 11 heldout mean</text>
+<rect x="260" y="220" width="530" height="23" rx="4" fill="#edf1f3"/><rect x="260" y="220" width="297.78" height="23" rx="4" fill="#875fa6"/>
+<text x="565.78" y="236" font-family="Segoe UI,Arial" font-size="11" font-weight="600" fill="#344d5f">6.74 n=24</text>
+</svg>
