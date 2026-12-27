@@ -2,7 +2,14 @@
 
 **A policy-grounded financial customer-support prototype using retrieval-augmented generation (RAG).** It searches the supplied FinBase policy corpus before asking Gemini to draft an answer, and renders citations so customers can review the source.
 
-> **Submission links:** Public application: `[ADD URL AFTER AUTHORIZED DEPLOYMENT]` · Demo video (≤5 minutes): `[ADD URL]`
+## Live Application
+
+**Live Demo:** https://finbase-ai-assistant.streamlit.app
+
+The application is deployed on Streamlit Community Cloud and provides AI-powered financial customer support using Retrieval-Augmented Generation (RAG), hybrid retrieval, Gemini, and ChromaDB.
+
+The public repository contains the application source code, architecture, setup instructions, and evaluation methodology. Supplied policy documents and derived runtime artifacts are excluded from public distribution.
+
 
 ## Problem and features
 
